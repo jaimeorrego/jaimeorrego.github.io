@@ -69,9 +69,6 @@ GEMOTT, Department of Geography, Universitat Autònoma de Barcelona, Spain.
 `2022` [Research Associate]{.ttl}\
 Transportation Research and Education Center (TREC), Portland State University, USA.
 
-`2021` [Transportation Platform Coordinator and Electoral Data Scientist]{.ttl}\
-Gabriel Boric presidential campaign, Santiago, Chile (remote).
-
 `2016–2022` [Graduate Research Assistant]{.ttl}\
 Portland State University, USA (2019: visiting researcher, Technical University of Munich, Germany).
 
@@ -414,7 +411,7 @@ Teaching assistant: Transportation networks; Traffic engineering; Public transpo
 
 ## Service and outreach
 
-### Work with public bodies
+### Policy work and public bodies
 
 `2026–present` [International Telecommunication Union (ITU)]{.ttl}\
 Working Group 10 on the digital twin maturity framework for cities: helps coordinate mobility content.
@@ -423,7 +420,7 @@ Working Group 10 on the digital twin maturity framework for cities: helps coordi
 Advisor, selected by open call.
 
 `2021` [Transport programme, Chile]{.ttl}\
-Coordination of the 15–20 specialists who drafted the transport chapter of the programme of the government elected in Chile in 2021; electoral data analysis for the same campaign.
+Coordinated the 15–20 specialists who drafted the transport chapter of the programme of the government elected in Chile in 2021 (Gabriel Boric presidential campaign; remote). Also carried out electoral data analysis for the campaign.
 
 `2015–2016` [Platform "A new transit system for Santiago"]{.ttl}\
 Executive Secretary of a platform convened to redesign Santiago's bus system; its proposals were presented to Chile's Secretary of Transportation.
