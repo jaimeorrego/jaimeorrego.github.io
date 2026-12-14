@@ -1,12 +1,11 @@
 /* Site styles */
 
 body {
-  line-height: 1.6;
+  line-height: 1.55;
 }
 
-/* Date tags written as `2026` in the CV: show as small labels, not code */
-main p > code,
-main li > code {
+/* Date tags written as `2026` (used where the CV layout script does not run) */
+main p > code {
   background: transparent;
   color: var(--bs-secondary-color, #6c757d);
   font-family: inherit;
@@ -17,19 +16,135 @@ main li > code {
   white-space: nowrap;
 }
 
-/* One-line plain-language summaries under CV entries */
-.summary {
-  font-size: 0.9em;
+/* ---------- CV entries: date column + body ---------- */
+.entry {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  column-gap: 1rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.95rem;
+}
+.entry-date {
   color: var(--bs-secondary-color, #6c757d);
-  border-left: 3px solid var(--bs-border-color, #dee2e6);
-  padding-left: 0.75em;
-  margin-top: -0.6em;
-  margin-bottom: 1.1em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding-top: 0.12rem;
+  font-variant-numeric: tabular-nums;
+}
+.entry-body {
+  color: var(--bs-secondary-color, #555);
+}
+.entry-body strong {
+  color: var(--bs-body-color);
+}
+.ttl {
+  font-weight: 600;
+  color: var(--bs-body-color);
+  font-size: 1rem;
 }
 
-/* Keep CV entries visually separated */
-main p {
-  margin-bottom: 0.8em;
+@media (max-width: 576px) {
+  .entry { grid-template-columns: 1fr; }
+  .entry-date { padding-top: 0; }
+}
+
+/* Small labels: Poster / Oral / role */
+.tag, .tag-link {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.05rem 0.45rem;
+  margin-left: 0.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  color: var(--bs-secondary-color, #6c757d);
+  vertical-align: 0.12em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tag-strong {
+  background: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #fff;
+}
+.tag-link {
+  color: var(--bs-link-color);
+  border-color: var(--bs-link-color);
+}
+.tag-link:hover {
+  background: var(--bs-link-color);
+  color: #fff;
+}
+
+/* One-line plain-language summaries: aligned with the entry body */
+.summary {
+  font-size: 0.87rem;
+  color: var(--bs-secondary-color, #6c757d);
+  border-left: 3px solid var(--bs-border-color, #dee2e6);
+  padding-left: 0.7em;
+  margin: -0.55rem 0 1rem 8.5rem;
+}
+.summary p { margin: 0; }
+@media (max-width: 576px) {
+  .summary { margin-left: 0; }
+}
+
+/* Section headings in the CV */
+main h2 {
+  margin-top: 2.4rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--bs-primary);
+}
+main h3 {
+  margin-top: 1.6rem;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--bs-secondary-color, #6c757d);
+}
+
+/* Folded blocks of older items */
+details.older-block {
+  margin: 0.2rem 0 1rem 0;
+}
+details.older-block > summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--bs-link-color);
+  margin-left: 8.5rem;
+  margin-bottom: 0.8rem;
+}
+@media (max-width: 576px) {
+  details.older-block > summary { margin-left: 0; }
+}
+
+/* CV intro and jump bar */
+.cv-intro {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+.cv-intro .btn {
+  margin-right: 0.6rem;
+}
+.cv-jump {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--bs-body-bg);
+  border-bottom: 1px solid var(--bs-border-color, #dee2e6);
+  padding: 0.45rem 0;
+  margin-bottom: 1rem;
+}
+.cv-jump p { margin: 0; }
+.cv-jump a {
+  display: inline-block;
+  margin-right: 1.1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
 }
 
 /* Research lines on the home page */
