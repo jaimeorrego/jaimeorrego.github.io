@@ -14,6 +14,7 @@ format:
       y: 2cm
     fontsize: 10pt
     toc: false
+    include-in-header: cv-style.typ
 ---
 
 ::: {.content-visible when-format="typst"}
@@ -321,7 +322,7 @@ With P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. *Friday Transport
 `2026` [Travel in Spain follows the clock, not the sun: seasonal patterns in urban travel behaviour across Spanish metropolitan areas]{.ttl} [Poster]{.tag}\
 **J. Orrego-Oñate**, P. Reyes, and L. M. L. Liebscht. *Urban Transitions 2026*, Sitges, Spain, November 2026.
 
-`2026` [Built environment and walking: individual-level limits and contextual models]{.ttl} [Poster]{.tag}\
+`2026` [Built environment and walking: individual-level limits and contextual models]{.ttl} [Poster]{.tag} [PDF](pdfs/2026_2.pdf){.tag-link}\
 **J. Orrego-Oñate**. *World Conference on Transport Research (WCTR)*, Toulouse, France, July 2026.
 
 `2025` [Superblocks and electoral outcomes: Examining local and spatial spillovers in Barcelona]{.ttl} [Oral]{.tag} [Slides](pdfs/2025_1.pdf){.tag-link}\
