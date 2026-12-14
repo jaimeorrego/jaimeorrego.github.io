@@ -1,11 +1,13 @@
 ---
-title: "website"
+title: "Jaime Orrego-Oñate"
+toc: false
 ---
 
-This is a Quarto website.
+Transport engineer and Juan de la Cierva postdoctoral researcher at the **GEMOTT** research group, Department of Geography, **Universitat Autònoma de Barcelona**.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I study travel behaviour, car ownership and the built environment, and how residents and voters respond to changes in urban streets.
 
-```{r}
-1 + 1
-```
+- [About me](about.qmd)
+- [Curriculum vitae](cv.qmd) · [PDF](Orrego-Onate_CV.pdf)
+- Email: [jaime.orrego@uab.cat](mailto:jaime.orrego@uab.cat)
+- ORCID: [0000-0001-9368-2909](https://orcid.org/0000-0001-9368-2909)

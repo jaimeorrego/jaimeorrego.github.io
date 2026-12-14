@@ -4,10 +4,16 @@ title: "About"
 
 # About Me
 
-I am Jaime Orrego Oñate, a civil engineer specialized in transport systems, with a strong focus on accessibility, sustainable mobility, and urban policy. I hold a PhD in Civil and Environmental Engineering from Portland State University (USA), a Master’s in Transport Engineering from the Universidad de Chile, and currently work as a postdoctoral researcher at the Universitat Autònoma de Barcelona, supported by a Juan de la Cierva fellowship.
+I am Jaime Orrego-Oñate, a civil engineer specialised in transport systems. My research looks at how people travel, how this differs between places and changes over time, and how residents and voters respond when cities change their streets. I hold a PhD in Civil and Environmental Engineering from Portland State University (USA, 2022) and a BSc and an MSc in Civil Engineering (Transportation) from the Universidad de Chile. Since 2023 I have worked at the Universitat Autònoma de Barcelona (GEMOTT research group, Department of Geography), with a Juan de la Cierva postdoctoral fellowship since 2025.
 
-Over the past decade, I have participated in various academic and applied research projects across Latin America, the United States, and Europe. My work bridges data-driven analysis with policy-relevant outcomes, aiming to understand how cities can foster equitable and low-carbon mobility systems. I collaborate closely with city governments, universities, and international networks to support decision-making in transport planning and accessibility evaluation.
+Before the PhD I worked as a traffic engineer in Santiago, Chile, and as Executive Secretary of a platform convened to redesign Santiago's bus system. Since then I have taken part in academic and applied research projects in Latin America, the United States and Europe, and I have worked with city governments, universities and international networks on transport planning and accessibility.
 
-My research combines spatial analysis, behavioral modeling, and policy evaluation, with a growing interest in public acceptability of sustainable mobility measures and the political dimensions of urban transformation.
+My work combines spatial analysis, behavioural modelling and policy evaluation. Current lines include:
 
-Outside of academia, I am passionate about contributing to better science governance and fostering international cooperation in research and policy.
+- **Place and travel:** how local and regional accessibility and the built environment relate to mode choice and walking, and how these relationships change with the scale of analysis.
+- **Change over time:** how travel patterns and car ownership change across Spanish cities and municipalities, using open national data such as mobile-phone origin–destination data.
+- **The politics of street change:** how voters respond to sustainable mobility interventions such as Barcelona's superblocks.
+
+Since 2026 I have been Principal Investigator for UAB in HANGOUT, a Driving Urban Transitions project on adolescents' accessibility and sustainable mobility, where I lead the work on mobility governance in four European cities. I also help coordinate mobility content in an International Telecommunication Union working group on digital twins for cities, and I teach practitioners at the Escuela de Movilidad Sostenible in Barcelona.
+
+The full record of my work is in the [CV](cv.qmd).
