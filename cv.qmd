@@ -66,11 +66,11 @@ I am a transport engineer who studies how people travel, how this differs betwee
 
 ## Publications
 
-(CA) corresponding author. † doctoral researcher I mentor.
+(CA) corresponding author.
 
 ### Journal articles
 
-`2026` E. Martells Cortes†, O. Marquet, M. Maciejewska, and **J. Orrego-Oñate**. Captive drivers or multimodal passengers? Segmenting car use for targeted mobility policies. *European Transport Studies*, 3, 100078. doi: <https://doi.org/10.1016/j.ets.2026.100078>
+`2026` E. Martells Cortes, O. Marquet, M. Maciejewska, and **J. Orrego-Oñate**. Captive drivers or multimodal passengers? Segmenting car use for targeted mobility policies. *European Transport Studies*, 3, 100078. doi: <https://doi.org/10.1016/j.ets.2026.100078>
 
 ::: {.content-visible when-format="html"}
 ::: {.summary}
@@ -86,7 +86,7 @@ In Barcelona, Granada, Palma and Valencia, the areas with the highest proximity 
 :::
 :::
 
-`2026` **J. Orrego-Oñate**, E. Martells Cortes†, and O. Marquet. Stability in the urban center and volatility in the periphery: travel patterns over time in Metropolitan Barcelona. *International Journal of Urban Sciences*, 1–21. doi: <https://doi.org/10.1080/12265934.2026.2636020>
+`2026` **J. Orrego-Oñate**, E. Martells Cortes, and O. Marquet. Stability in the urban center and volatility in the periphery: travel patterns over time in Metropolitan Barcelona. *International Journal of Urban Sciences*, 1–21. doi: <https://doi.org/10.1080/12265934.2026.2636020>
 
 ::: {.content-visible when-format="html"}
 ::: {.summary}
@@ -94,7 +94,7 @@ Travel patterns in Metropolitan Barcelona stayed stable in the urban core over t
 :::
 :::
 
-`2025` M.-B. Fernández Núñez†, **J. Orrego-Oñate**, M. Triguero-Mas, and O. Marquet. Electoral consequences of urban interventions: The case of superblocks, school streets, and bike lanes in Barcelona. *Cities*, 165, 106130. doi: <https://doi.org/10.1016/j.cities.2025.106130>
+`2025` M.-B. Fernández Núñez, **J. Orrego-Oñate**, M. Triguero-Mas, and O. Marquet. Electoral consequences of urban interventions: The case of superblocks, school streets, and bike lanes in Barcelona. *Cities*, 165, 106130. doi: <https://doi.org/10.1016/j.cities.2025.106130>
 
 ::: {.content-visible when-format="html"}
 ::: {.summary}
@@ -110,7 +110,7 @@ In mid-sized Spanish cities, how accessible people think their area is and how a
 :::
 :::
 
-`2024` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez†, and O. Marquet. Diminishing returns of additional active travel infrastructure: Evaluating Barcelona's decade of sustainable transportation progress. *Journal of Urban Mobility*, 6, 100092. doi: <https://doi.org/10.1016/j.urbmob.2024.100092>
+`2024` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez, and O. Marquet. Diminishing returns of additional active travel infrastructure: Evaluating Barcelona's decade of sustainable transportation progress. *Journal of Urban Mobility*, 6, 100092. doi: <https://doi.org/10.1016/j.urbmob.2024.100092>
 
 ::: {.content-visible when-format="html"}
 ::: {.summary}
@@ -152,7 +152,7 @@ Models of individual trips that hold trip distance fixed recover only part of th
 :::
 :::
 
-`Completed` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez†, C. Thraves, and O. Marquet. Voter loyalty and vote transfers near Barcelona's Superblocks: a tract-level ecological inference analysis. To be submitted to *Transport Policy*.
+`Completed` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez, C. Thraves, and O. Marquet. Voter loyalty and vote transfers near Barcelona's Superblocks: a tract-level ecological inference analysis. To be submitted to *Transport Policy*.
 
 ::: {.content-visible when-format="html"}
 ::: {.summary}
@@ -160,7 +160,15 @@ A tract-level analysis of vote transfers near the superblocks finds no pattern o
 :::
 :::
 
-<!-- TODO Jaime: add the motorisation panel paper, the Zina paper (municipal mobility clustering, with P. Reyes) and the clock-vs-sun paper once they have titles/status. -->
+`Working paper` **J. Orrego-Oñate**. Where car ownership stops growing: income, density and fleet ageing in Spanish municipalities, 2015–2023.
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+A yearly panel of 1,349 Spanish municipalities (2015–2023): preliminary results suggest that income explains less and density more of how many cars there are per adult.
+:::
+:::
+
+<!-- TODO Jaime: add the Zina paper (municipal mobility clustering, with P. Reyes) and the clock-vs-sun paper once they have titles/status. -->
 
 ### Reports
 
@@ -276,6 +284,8 @@ Whether a walkability index built for the Portland region can be used in travel 
 
 ### Invited seminars and lectures
 
+`2026` **J. Orrego-Oñate**. [Geografías del coche: variaciones espaciales en la motorización y el viaje, de Barcelona a España](pdfs/2026_1.pdf). Inaugural lecture of the 2026–2027 academic year, *Doctoral Programme in Geography*, Universitat Autònoma de Barcelona, 10 December 2026 ([announcement](pdfs/2026_1_poster.pdf)).
+
 `2025` **J. Orrego-Oñate**. Del espacio vial al peatonal: ¿Puede el rediseño urbano fomentar caminar? Invited lecture, *Reflexiones desde Barcelona: Movilidad urbana y espacio público – Rompiendo paradigmas*, Instituto de Estudios Urbanos y Territoriales, Pontificia Universidad Católica de Chile, Santiago, April 2025.
 
 `2025` **J. Orrego-Oñate**. De la movilidad al apoyo electoral: Aceptabilidad de las transformaciones urbanas en Barcelona. Invited seminar, *Seminario Viernes de Transporte*, Department of Civil Engineering, Universidad de Chile, Santiago, April 2025.
@@ -288,14 +298,14 @@ Whether a walkability index built for the Portland region can be used in travel 
 
 `2017` Walk, don't run? Advancing the state of the practice in pedestrian demand modeling. *9th Annual Transportation and Communities Summit*, Portland, OR, September 2017.
 
-## Supervision and mentoring
+## Supervision and collaboration with early-career researchers
 
-`Master's theses` Formal co-direction of two master's theses: Universitat Autònoma de Barcelona; Universidad Carlos III de Madrid (with the Barcelona Supercomputing Center).
+`Master's theses` Co-direction of two master's theses: Universitat Autònoma de Barcelona; Universidad Carlos III de Madrid (with the Barcelona Supercomputing Center).
 <!-- TODO Jaime: add student names, years and thesis titles. -->
 
-`Doctoral researchers` Mentoring of two doctoral researchers at UAB through co-authored papers: M.-B. Fernández Núñez (*Cities*, 2025; two studies I led) and E. Martells Cortes (*International Journal of Urban Sciences*, 2026, as co-author on a study I led; *European Transport Studies*, 2026, his own paper, with me as last author).
+`Doctoral researchers` Joint papers with doctoral researchers of the department: M.-B. Fernández Núñez (*Cities*, 2025) and E. Martells Cortes (*International Journal of Urban Sciences*, 2026; *European Transport Studies*, 2026).
 
-`Research staff` Hiring and supervision of a research assistant in the HANGOUT project (UAB, 2026–present).
+`Research staff` Supervision of a research assistant in the HANGOUT project (UAB, 2026–present).
 
 ## Teaching
 
