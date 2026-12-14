@@ -1,13 +1,46 @@
 ---
 title: "Jaime Orrego-Oñate"
+subtitle: "Transport engineer · Juan de la Cierva postdoctoral researcher, GEMOTT, Universitat Autònoma de Barcelona"
 toc: false
 ---
 
-Transport engineer and Juan de la Cierva postdoctoral researcher at the **GEMOTT** research group, Department of Geography, **Universitat Autònoma de Barcelona**.
+I study how people travel, how this differs between places and changes over time, and how residents and voters respond when cities change their streets. My work combines spatial analysis, behavioural models and open mobility data.
 
-I study travel behaviour, car ownership and the built environment, and how residents and voters respond to changes in urban streets.
+I trained as a civil engineer at the Universidad de Chile and worked as a traffic engineer in Santiago before my PhD at Portland State University (USA, 2022). Since 2023 I have worked in the Department of Geography of the Universitat Autònoma de Barcelona, and since 2026 I am Principal Investigator for UAB in the HANGOUT project.
 
-- [About me](about.qmd)
-- [Curriculum vitae](cv.qmd) · [PDF](Orrego-Onate_CV.pdf)
-- Email: [jaime.orrego@uab.cat](mailto:jaime.orrego@uab.cat)
-- ORCID: [0000-0001-9368-2909](https://orcid.org/0000-0001-9368-2909)
+## Research lines
+
+::: {.lines}
+::: {}
+#### Place and travel
+How local and regional accessibility and the built environment relate to mode choice and walking, and why results change with the scale of analysis.
+:::
+
+::: {}
+#### Change over time
+How travel patterns and car ownership change across Spanish cities and municipalities, using open national data.
+:::
+
+::: {}
+#### Politics of street change
+How voters respond to sustainable mobility interventions such as Barcelona's superblocks.
+:::
+:::
+
+More on each line, with the related papers and projects, on the [Research](research.qmd) page.
+
+## Recent
+
+`2026` Principal Investigator for UAB in **HANGOUT** (Driving Urban Transitions), on adolescents' accessibility and sustainable mobility in four European cities.
+
+`2026` New papers in *International Journal of Urban Sciences*, *European Transport Studies* and *Environmental Pollution*.
+
+`2026` Posters at the World Conference on Transport Research (Toulouse) and Urban Transitions 2026 (Sitges).
+
+`2026` Admitted as a member of the Chilean Society of Transport Engineering (SOCHITRAN).
+
+`2026` Helping coordinate mobility content in the ITU working group on digital twins for cities.
+
+## Contact
+
+[jaime.orrego@uab.cat](mailto:jaime.orrego@uab.cat) · ORCID [0000-0001-9368-2909](https://orcid.org/0000-0001-9368-2909) · [Full CV](cv.qmd) ([PDF](Orrego-Onate_CV.pdf))

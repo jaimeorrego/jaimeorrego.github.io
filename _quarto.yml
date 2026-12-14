@@ -1,21 +1,50 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - research.qmd
+    - cv.qmd
+    - about.qmd
+  resources:
+    - pdfs/
 
 website:
-  title: "Jaime Orrego Oñate"
+  title: "Jaime Orrego-Oñate"
+  description: "Transport engineer and postdoctoral researcher at the Universitat Autònoma de Barcelona (GEMOTT). Travel behaviour, car ownership, built environment and the politics of street change."
+  site-url: https://jaimeorrego.github.io
+  search: true
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
+      - href: research.qmd
+        text: Research
       - href: cv.qmd
         text: CV
+    right:
+      - icon: file-earmark-pdf
+        href: Orrego-Onate_CV.pdf
+        aria-label: CV as PDF
+      - icon: envelope
+        href: mailto:jaime.orrego@uab.cat
+        aria-label: Email
+      - text: ORCID
+        href: https://orcid.org/0000-0001-9368-2909
+      - icon: github
+        href: https://github.com/jaimeorrego
+        aria-label: GitHub
+  page-footer:
+    left: "Jaime Orrego-Oñate · GEMOTT, Department of Geography, Universitat Autònoma de Barcelona"
+    right: "Last updated December 2026"
 
 format:
   html:
-    theme: solar
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
     toc: true
+    toc-title: "On this page"
 
 editor: visual

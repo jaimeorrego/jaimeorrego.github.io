@@ -1,0 +1,41 @@
+---
+title: "Research"
+---
+
+My research asks how people travel, how this differs between places and over time, and what happens politically when cities change their streets. The three lines below are connected: estimates of how places shape travel are used in planning; those estimates may not hold over time; and the changes cities make to streets have to win support from residents and voters.
+
+## Place and travel
+
+Transport models usually assume that the effect of density, land-use mix or accessibility on travel is the same everywhere. My PhD at Portland State University asked whether this holds across places and scales.
+
+- **Places differ, not only people.** With a spatial latent class model, places fall into behavioural classes defined by their local and regional accessibility, and mode choice differs between classes ([*Journal of Transport and Land Use*, 2023](https://doi.org/10.5198/jtlu.2023.2115)).
+- **Perception matters.** In mid-sized Spanish cities, perceived and objective accessibility predict walking differently ([*Transportation Research Part A*, 2025](https://doi.org/10.1016/j.tra.2024.104340)).
+- **Scale matters.** Models of individual trips that hold trip distance fixed recover only part of the association between the built environment and walking (manuscript under revision).
+- **Built environment and trip making.** In the Portland region, built environment variables improve models of how many trips households make ([*Transportation Research Record*, 2019](https://doi.org/10.1177/0361198119841854)).
+
+Related projects: the Pedestrian Index of the Environment and bicycle planning tools for the National Institute for Transportation and Communities (USA); STEPP (RecerCaixa) and ECOMOV (Spanish Ministry of Science) at UAB.
+
+## Change over time
+
+Most evidence on travel comes from one place at one moment. This line looks at how travel and car ownership change over years.
+
+- **Barcelona's core and periphery.** Travel patterns in Metropolitan Barcelona stayed stable in the urban core but changed in the periphery ([*International Journal of Urban Sciences*, 2026](https://doi.org/10.1080/12265934.2026.2636020)).
+- **A decade of infrastructure.** City-level travel patterns in Barcelona changed little during a decade of expansion of walking and cycling infrastructure ([*Journal of Urban Mobility*, 2024](https://doi.org/10.1016/j.urbmob.2024.100092)).
+- **Car ownership in Spain.** I have built a yearly panel of car and motorcycle ownership in Spanish municipalities, 2015–2023, from vehicle registers and census data (in preparation).
+- **Clock or sun.** With the Barcelona Supercomputing Center and Spain's open mobile-phone mobility data, ongoing work suggests that travel timing in Spain follows the clock rather than daylight (poster, Urban Transitions 2026).
+
+## Politics of street change
+
+Cities such as Barcelona have reallocated street space from cars to people. These changes are often contested, and their electoral consequences are rarely measured.
+
+- **Superblocks and votes.** Support for the governing party fell less, or rose, near Barcelona's superblocks ([*Cities*, 2025](https://doi.org/10.1016/j.cities.2025.106130)).
+- **Voter flows.** A tract-level analysis of vote transfers near the superblocks finds no pattern of electoral backlash (completed; to be submitted).
+- **Who drives, and why.** Car users in the Barcelona Metropolitan Region fall into four profiles that differ mainly in how often they drive and how satisfied they are with public transport, which matters for targeting policy ([*European Transport Studies*, 2026](https://doi.org/10.1016/j.ets.2026.100078)).
+
+Related projects: ATRAPA (ERC Starting Grant, UAB), on opposition to and acceptance of sustainable travel interventions; HANGOUT (Driving Urban Transitions), where I lead the mapping of mobility governance in four European cities.
+
+## Data and methods
+
+I work mostly with open data: household travel surveys, Spain's mobile-phone origin–destination data (Ministry of Transport), vehicle registers, census and electoral results at small-area level, and official bulletins and mobility plans. Methods include discrete choice and latent class models, spatial and panel regression, ecological inference for voter flows, and language-model-assisted coding of policy documents with every quote checked against the source.
+
+The full list of papers, projects and talks is in the [CV](cv.qmd).

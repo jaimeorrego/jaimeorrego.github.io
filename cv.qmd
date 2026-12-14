@@ -1,7 +1,11 @@
 ---
 title: "Curriculum Vitae"
 format:
-  html: default
+  html:
+    format-links:
+      - format: typst
+        text: PDF
+        icon: file-earmark-pdf
   typst:
     output-file: Orrego-Onate_CV.pdf
     papersize: a4
@@ -14,10 +18,12 @@ format:
 
 # Jaime Orrego-Oñate
 
-[jaime.orrego@uab.cat](mailto:jaime.orrego@uab.cat) \| ORCID [0000-0001-9368-2909](https://orcid.org/0000-0001-9368-2909) \| [jaimeorrego.github.io](https://jaimeorrego.github.io)
+[jaime.orrego@uab.cat](mailto:jaime.orrego@uab.cat) \| ORCID [0000-0001-9368-2909](https://orcid.org/0000-0001-9368-2909) \| [jaimeorrego.github.io](https://jaimeorrego.github.io) \| [github.com/jaimeorrego](https://github.com/jaimeorrego)
 
 ::: {.content-visible when-format="html"}
-[Download this CV as PDF](Orrego-Onate_CV.pdf)
+[Download this CV as PDF](Orrego-Onate_CV.pdf). On this page, short grey notes under some entries explain in plain language what a paper found or what a project is about; they are not included in the PDF.
+
+I am a transport engineer who studies how people travel, how this differs between places and changes over time, and how residents and voters respond when cities change their streets. My work follows three lines: **place and travel** (accessibility, the built environment and mode choice), **change over time** (travel patterns and car ownership across Spanish cities and municipalities) and the **politics of street change** (electoral responses to interventions such as Barcelona's superblocks). See [Research](research.qmd) for an overview.
 :::
 
 **Keywords:** travel behaviour; car ownership; built environment; accessibility; local transport policy; electoral behaviour; urban mobility data.
@@ -42,17 +48,11 @@ format:
 
 `2022` **Research Associate**, *Transportation Research and Education Center (TREC), Portland State University*, Portland, OR, USA
 
-`2021` **Transportation Platform Coordinator**, *Gabriel Boric presidential campaign*, Santiago, Chile (remote). Coordinated the 15–20 specialists who drafted the transport chapter of the government programme.
+`2021` **Transportation Platform Coordinator** and **Electoral Data Scientist**, *Gabriel Boric presidential campaign*, Santiago, Chile (remote)
 
-`2021` **Electoral Data Scientist**, *Gabriel Boric presidential campaign*, Santiago, Chile (remote)
+`2016–2022` **Graduate Research Assistant**, *Portland State University*, Portland, OR, USA (2019: visiting researcher, Technical University of Munich, Germany)
 
-`2020` **Graduate Research Assistant**, *Portland State University*, Portland, OR, USA
-
-`2019` **Visiting Researcher**, *Technical University of Munich (TUM)*, Munich, Germany
-
-`2016–2018` **Graduate Research Assistant**, *Portland State University*, Portland, OR, USA
-
-`2015–2016` **Executive Secretary**, *Platform "A new transit system for Santiago"*, Santiago, Chile. The platform's proposals for redesigning Santiago's bus system were presented to Chile's Secretary of Transportation.
+`2015–2016` **Executive Secretary**, *Platform "A new transit system for Santiago"*, Santiago, Chile
 
 `2015` **Research Assistant**, *Universidad de Chile*, Santiago, Chile
 
@@ -66,43 +66,107 @@ format:
 
 ## Publications
 
+(CA) corresponding author. † doctoral researcher I mentor.
+
 ### Journal articles
 
-`2026` E. Martells Cortes, O. Marquet, M. Maciejewska, and **J. Orrego-Oñate**. Captive drivers or multimodal passengers? Segmenting car use for targeted mobility policies. *European Transport Studies*, 3, 100078. doi: <https://doi.org/10.1016/j.ets.2026.100078>
+`2026` E. Martells Cortes†, O. Marquet, M. Maciejewska, and **J. Orrego-Oñate**. Captive drivers or multimodal passengers? Segmenting car use for targeted mobility policies. *European Transport Studies*, 3, 100078. doi: <https://doi.org/10.1016/j.ets.2026.100078>
 
-`2026` A. Patel, S. Gómez, F. Montana, M. Cirach, **J. Orrego-Oñate**, T. Iungman, S. Khomenko, M. Nieuwenhuijsen, O. Marquet, and N. Mueller. The interplay of urban proximity, environmental exposures and health impacts in Spanish cities. *Environmental Pollution*, 413, 129400. doi: <https://doi.org/10.1016/j.envpol.2026.129400>
+::: {.content-visible when-format="html"}
+::: {.summary}
+Using a 2021 survey of the Barcelona Metropolitan Region, car users fall into four profiles that differ mainly in how often they drive and how satisfied they are with public transport.
+:::
+:::
 
-`2026` **J. Orrego-Oñate**, E. Martells Cortes, and O. Marquet. Stability in the urban center and volatility in the periphery: travel patterns over time in Metropolitan Barcelona. *International Journal of Urban Sciences*, 1–21. doi: <https://doi.org/10.1080/12265934.2026.2636020>
+`2026` A. Patel (CA), S. Gómez, F. Montana, M. Cirach, **J. Orrego-Oñate**, T. Iungman, S. Khomenko, M. Nieuwenhuijsen, O. Marquet, and N. Mueller. The interplay of urban proximity, environmental exposures and health impacts in Spanish cities. *Environmental Pollution*, 413, 129400. doi: <https://doi.org/10.1016/j.envpol.2026.129400>
 
-`2025` M.-B. Fernández Núñez, **J. Orrego-Oñate**, M. Triguero-Mas, and O. Marquet. Electoral consequences of urban interventions: The case of superblocks, school streets, and bike lanes in Barcelona. *Cities*, 165, 106130. doi: <https://doi.org/10.1016/j.cities.2025.106130>
+::: {.content-visible when-format="html"}
+::: {.summary}
+In Barcelona, Granada, Palma and Valencia, the areas with the highest proximity (walkable, "15-minute" areas) also had more air pollution and less greenery.
+:::
+:::
 
-`2025` **J. Orrego-Oñate** and O. Marquet. The role of perceived and objective accessibility in shaping walking behavior: Insights from mid-sized Spanish cities. *Transportation Research Part A: Policy and Practice*, 192, 104340. doi: <https://doi.org/10.1016/j.tra.2024.104340>
+`2026` **J. Orrego-Oñate**, E. Martells Cortes†, and O. Marquet. Stability in the urban center and volatility in the periphery: travel patterns over time in Metropolitan Barcelona. *International Journal of Urban Sciences*, 1–21. doi: <https://doi.org/10.1080/12265934.2026.2636020>
 
-`2024` **J. Orrego-Oñate**, M.-B. Fernández Núñez, and O. Marquet. Diminishing returns of additional active travel infrastructure: Evaluating Barcelona's decade of sustainable transportation progress. *Journal of Urban Mobility*, 6, 100092. doi: <https://doi.org/10.1016/j.urbmob.2024.100092>
+::: {.content-visible when-format="html"}
+::: {.summary}
+Travel patterns in Metropolitan Barcelona stayed stable in the urban core over time but changed in the periphery.
+:::
+:::
 
-`2023` **J. Orrego-Oñate**, K. J. Clifton, and R. Hurtubia. Heterogeneity in mode choice behavior: A spatial latent class approach based on accessibility measures. *Journal of Transport and Land Use*, 16(1), 105–129. doi: <https://doi.org/10.5198/jtlu.2023.2115>
+`2025` M.-B. Fernández Núñez†, **J. Orrego-Oñate**, M. Triguero-Mas, and O. Marquet. Electoral consequences of urban interventions: The case of superblocks, school streets, and bike lanes in Barcelona. *Cities*, 165, 106130. doi: <https://doi.org/10.1016/j.cities.2025.106130>
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+Support for Barcelona's governing party fell less, or rose, near superblocks.
+:::
+:::
+
+`2025` **J. Orrego-Oñate** (CA) and O. Marquet. The role of perceived and objective accessibility in shaping walking behavior: Insights from mid-sized Spanish cities. *Transportation Research Part A: Policy and Practice*, 192, 104340. doi: <https://doi.org/10.1016/j.tra.2024.104340>
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+In mid-sized Spanish cities, how accessible people think their area is and how accessible it is measured to be predict walking differently.
+:::
+:::
+
+`2024` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez†, and O. Marquet. Diminishing returns of additional active travel infrastructure: Evaluating Barcelona's decade of sustainable transportation progress. *Journal of Urban Mobility*, 6, 100092. doi: <https://doi.org/10.1016/j.urbmob.2024.100092>
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+City-level travel patterns in Barcelona changed little during a decade of expansion of walking and cycling infrastructure.
+:::
+:::
+
+`2023` **J. Orrego-Oñate** (CA), K. J. Clifton, and R. Hurtubia. Heterogeneity in mode choice behavior: A spatial latent class approach based on accessibility measures. *Journal of Transport and Land Use*, 16(1), 105–129. doi: <https://doi.org/10.5198/jtlu.2023.2115>
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+Places, not only people, differ in how they travel: places fall into behavioural classes defined by their local and regional accessibility, and mode choice differs between classes.
+:::
+:::
 
 `2019` Q. Zhang, K. J. Clifton, R. Moeckel, and **J. Orrego-Oñate**. Household trip generation and the built environment: Does more density mean more trips? *Transportation Research Record: Journal of the Transportation Research Board*, 2673(5). doi: <https://doi.org/10.1177/0361198119841854>
 
+::: {.content-visible when-format="html"}
+::: {.summary}
+In the Portland region, built environment variables were positively associated with the number of trips and tours households make, and improved trip-generation models.
+:::
+:::
+
 `2018` P. Singleton, J. Totten, **J. Orrego-Oñate**, R. Schneider, and K. J. Clifton. Making strides: State of the practice of pedestrian forecasting in regional travel models. *Transportation Research Record: Journal of the Transportation Research Board*, 2672(35). doi: <https://doi.org/10.1177/0361198118773555>
 
-### Manuscripts under review and in preparation
+::: {.content-visible when-format="html"}
+::: {.summary}
+A review of 48 large US metropolitan planning organisations: most now model walking, and the main barrier to better forecasts is the lack of data on walking.
+:::
+:::
 
-`Under review` **J. Orrego-Oñate**. Why the built environment looks weak in walking models: trip distance and the scale of analysis. *Journal of Transport Geography*, second-round revision.
+### Manuscripts under review and completed
 
-`In preparation` **J. Orrego-Oñate**, M.-B. Fernández Núñez, C. Thraves, and O. Marquet. Voter loyalty and vote transfers near Barcelona's Superblocks: a tract-level ecological inference analysis. Completed; to be submitted to *Transport Policy*.
+`Under review` **J. Orrego-Oñate** (CA). Why the built environment looks weak in walking models: trip distance and the scale of analysis. *Journal of Transport Geography*, second-round revision.
 
-`In preparation` **J. Orrego-Oñate**. Car and motorcycle ownership in Spanish municipalities, 2015–2023 (DGT and INE yearly panel). Manuscript in preparation.
+::: {.content-visible when-format="html"}
+::: {.summary}
+Models of individual trips that hold trip distance fixed recover only part of the association between the built environment and walking.
+:::
+:::
 
-<!-- TODO Jaime: add the Zina paper (municipal mobility clustering, with P. Reyes) and the clock-vs-sun paper once they have titles/status. -->
+`Completed` **J. Orrego-Oñate** (CA), M.-B. Fernández Núñez†, C. Thraves, and O. Marquet. Voter loyalty and vote transfers near Barcelona's Superblocks: a tract-level ecological inference analysis. To be submitted to *Transport Policy*.
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+A tract-level analysis of vote transfers near the superblocks finds no pattern of electoral backlash.
+:::
+:::
+
+<!-- TODO Jaime: add the motorisation panel paper, the Zina paper (municipal mobility clustering, with P. Reyes) and the clock-vs-sun paper once they have titles/status. -->
 
 ### Reports
 
 `2024` J. Broach, K. Currans, J. Roll, and **J. Orrego-Oñate**. [Incorporating bicycle activity and vehicle travel reduction from bicycle infrastructure into strategic planning tools](pdfs/nitc_1.pdf). *NITC-TT-1314. National Institute for Transportation and Communities*.
 
 `2019` K. J. Clifton, **J. Orrego-Oñate**, P. Singleton, and R. J. Schneider. Transferability & forecasting of the Pedestrian Index of the Environment (PIE) for modeling applications. *NITC-RR-1028. Portland, OR: Transportation Research and Education Center (TREC)*. doi: <https://dx.doi.org/10.15760/trec.218>
-
-`2016` Contributed to the Santiago case of the ifmo/DLR study *Mobility trends in cutting-edge cities* (Goletz, Feige and Heinrichs, 2016). <https://elib.dlr.de/110559/>
 
 ### Refereed proceedings
 
@@ -114,7 +178,19 @@ format:
 
 `2026–2028` **HANGOUT — Unlocking adolescents' urban accessibility and sustainable mobility transitioning to adulthood.** Driving Urban Transitions Partnership, call 2024; UAB part funded by the Agencia Estatal de Investigación (ref. PCI2025-167196-2). Coordinator: Filipe Moura, IST-ID (Lisbon, Portugal); eight partners in six countries. Total €1,532,772; UAB €175,000. *Role:* **Principal Investigator for UAB.** Manages UAB's budget, leads the governance-mapping work package (council documents and plans in four European cities), hired and supervises a research assistant.
 
+::: {.content-visible when-format="html"}
+::: {.summary}
+How adolescents' access to the city and their travel change as they become adults, and which public bodies and rules shape their mobility.
+:::
+:::
+
 `2024–2028` **ATRAPA — The active travel backlash paradox: opposition and acceptability determinants of built environment-based sustainable travel interventions.** European Research Council Starting Grant 2023 (GA 101117700). PI: Oriol Marquet, UAB. €1,499,870. *Role:* researcher. Review and analysis of electoral data; co-author of the *Cities* (2025) paper; leads two working papers, including the voter-flow study.
+
+::: {.content-visible when-format="html"}
+::: {.summary}
+Why interventions that give street space to walking and cycling meet opposition, and what makes them acceptable.
+:::
+:::
 
 `2022–2025` **STEPP — Social transport equity by planning for proximity.** RecerCaixa, "la Caixa" Foundation (SR22-00147). PI: Oriol Marquet, UAB. €97,470. *Role:* researcher. Data analysis for the *Transportation Research Part A* (2025) paper.
 
@@ -128,7 +204,13 @@ format:
 
 `2016–2018` **Transferability and forecasting of the Pedestrian Index of the Environment for modeling applications.** National Institute for Transportation and Communities (NITC-RR-1028). PI: Kelly J. Clifton, Portland State University. US\$137,267. *Role:* research assistant. Empirical analysis and transferability tests; co-author of the project report (2019).
 
-`2015–2016` **Mobility trends in cutting-edge cities.** Institute for Mobility Research (ifmo); led by the German Aerospace Center (DLR), Institute of Transport Research, with Universidad de Chile for the Santiago case. *Role:* research assistant. Data cleaning, interviews and their transcription, organisation of focus groups.
+::: {.content-visible when-format="html"}
+::: {.summary}
+Whether a walkability index built for the Portland region can be used in travel models of other US regions.
+:::
+:::
+
+`2015–2016` **Mobility trends in cutting-edge cities.** Institute for Mobility Research (ifmo); led by the German Aerospace Center (DLR), Institute of Transport Research, with Universidad de Chile for the Santiago case. *Role:* research assistant. Data cleaning, interviews and their transcription, organisation of focus groups. Report: Goletz, Feige and Heinrichs (2016), <https://elib.dlr.de/110559/>
 
 ## Fellowships and grants
 
@@ -164,33 +246,33 @@ format:
 
 `2025` **J. Orrego-Oñate**, M.-B. Fernández Núñez, A. Guevara, and O. Marquet. [Superblocks and electoral outcomes: Examining local and spatial spillovers in Barcelona](pdfs/2025_1.pdf). Oral presentation. *AESOP Congress 2025*, Istanbul, Turkey, July 2025.
 
-`2025` **J. Orrego-Oñate** and J. Broach. [The evolving urban commute: Understanding temporal shifts in trip purposes in the Puget Sound region](pdfs/2025_2.pdf). *NECTAR Cluster 6–8 meeting*, Lisbon, Portugal, June 2025.
+`2025` **J. Orrego-Oñate** and J. Broach. [The evolving urban commute: Understanding temporal shifts in trip purposes in the Puget Sound region](pdfs/2025_2.pdf). Oral presentation. *NECTAR Cluster 6–8 meeting*, Lisbon, Portugal, June 2025.
 
 `2024` **J. Orrego-Oñate**, E. Martells Cortes, and O. Marquet. [Travel behavior trends in the peri-urban and suburban areas of Barcelona](pdfs/2024_2.pdf). Poster. *Urban Transitions 2024*, Sitges, Spain, November 2024.
 
-`2024` **J. Orrego-Oñate** and O. Marquet. [Urban density and mode selection: The interplay between calculated and perceived accessibility](pdfs/2024_1.pdf). *Proximity Planning International Congress*, Madrid, Spain, June 2024.
+`2024` **J. Orrego-Oñate** and O. Marquet. [Urban density and mode selection: The interplay between calculated and perceived accessibility](pdfs/2024_1.pdf). Oral presentation. *Proximity Planning International Congress*, Madrid, Spain, June 2024.
 
-`2023` **J. Orrego-Oñate**, M.-B. Fernández Núñez, and O. Marquet. [Assessing the impact of active transportation infrastructure on travel patterns in Barcelona](pdfs/2023_1.pdf). Oral presentation. *9th EUGEO Congress*, Barcelona, Spain, September 2023.
+`2023` **J. Orrego-Oñate**, M.-B. Fernández Núñez, and O. Marquet. [Diminishing returns of additional active travel infrastructure? Evaluating Barcelona's decade of sustainable transportation progress](pdfs/2023_1.pdf). Oral presentation. *9th EUGEO Congress*, Barcelona, Spain, September 2023.
 
 `2021` **J. Orrego-Oñate**, K. J. Clifton, and R. Hurtubia. [Spatial segmentation of mode choice behavior: a latent class approach based on accessibility and the built environment](pdfs/2021_1.pdf). Oral presentation. *World Symposium on Transport and Land Use Research (WSTLUR)*, Portland, OR (online), September 2021.
 
-`2020` **J. Orrego-Oñate** and K. J. Clifton. [Nonlinearities in the relationship between the built environment and metropolitan structure with automobile and walking modal share](pdfs/2020_1.pdf). *99th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2020.
+`2020` **J. Orrego-Oñate** and K. J. Clifton. [Nonlinearities in the relationship between the built environment and metropolitan structure with automobile and walking modal share](pdfs/2020_1.pdf). Poster. *99th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2020.
 
-`2019` Q. Zhang, K. J. Clifton, R. Moeckel, and **J. Orrego-Oñate**. [Household trip generation and the built environment: Does more density mean more trips?](pdfs/2019_1.pdf) *98th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2019.
+`2019` Q. Zhang, K. J. Clifton, R. Moeckel, and **J. Orrego-Oñate**. [Household trip generation and the built environment: Does more density mean more trips?](pdfs/2019_1.pdf) Poster. *98th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2019.
 
-`2018` **J. Orrego-Oñate** and K. J. Clifton. [Exploring built environment relationships with walking between and within metropolitan areas](pdfs/2018_3.pdf). *19th International Conference on Walking and Liveable Communities (WALK21)*, Bogotá, Colombia, October 2018.
+`2018` **J. Orrego-Oñate** and K. J. Clifton. [Exploring built environment relationships with walking between and within metropolitan areas](pdfs/2018_3.pdf). Poster. *19th International Conference on Walking and Liveable Communities (WALK21)*, Bogotá, Colombia, October 2018.
 
-`2018` **J. Orrego-Oñate**, K. J. Clifton, P. Singleton, and R. Schneider. [An exploration of the inter- and intra-regional relationships between the built environment and walking](pdfs/2018_2.pdf). *15th International Conference on Travel Behaviour Research (IATBR)*, Santa Barbara, CA, July 2018.
+`2018` **J. Orrego-Oñate**, K. J. Clifton, P. Singleton, and R. Schneider. [An exploration of the inter- and intra-regional relationships between the built environment and walking](pdfs/2018_2.pdf). Oral presentation. *15th International Conference on Travel Behaviour Research (IATBR)*, Santa Barbara, CA, July 2018.
 
-`2018` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Density differences: Exploring built environment relationships with walking between and within metropolitan areas](pdfs/2018_1.pdf). *97th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2018.
+`2018` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Density differences: Exploring built environment relationships with walking between and within metropolitan areas](pdfs/2018_1.pdf). Poster. *97th Annual Meeting of the Transportation Research Board*, Washington, D.C., January 2018.
 
-`2017` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Transferring the Pedestrian Index of the Environment](pdfs/2017_3.pdf). *57th ACSP Annual Meeting*, Denver, CO, October 2017.
+`2017` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Transferring the Pedestrian Index of the Environment](pdfs/2017_3.pdf). Oral presentation. *57th ACSP Annual Meeting*, Denver, CO, October 2017.
 
-`2017` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Analyzing the relationship of walking and the built environment](pdfs/2017_2.pdf). *9th Annual Transportation and Communities Summit*, Portland, OR, September 2017.
+`2017` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Analyzing the relationship of walking and the built environment](pdfs/2017_2.pdf). Poster. *9th Annual Transportation and Communities Summit*, Portland, OR, September 2017.
 
-`2017` P. A. Singleton, K. J. Clifton, J. Totten, and **J. Orrego-Oñate**. [Assessing the transferability of the Pedestrian Index of the Environment (PIE) walkability measure for pedestrian modeling](pdfs/2017_1.pdf). *16th TRB National Transportation Planning Applications Conference*, Raleigh, NC, May 2017.
+`2017` P. A. Singleton, K. J. Clifton, J. Totten, and **J. Orrego-Oñate**. [Assessing the transferability of the Pedestrian Index of the Environment (PIE) walkability measure for pedestrian modeling](pdfs/2017_1.pdf). Oral presentation. *16th TRB National Transportation Planning Applications Conference*, Raleigh, NC, May 2017.
 
-`2013` L. J. Basso, C. E. Cortés, and **J. Orrego-Oñate**. [Funciones de congestión en corredores segregados de buses usando microsimulación](pdfs/2013_1.pdf). *XVI Congreso Chileno de Ingeniería de Transporte*, Santiago, Chile, August 2013.
+`2013` L. J. Basso, C. E. Cortés, and **J. Orrego-Oñate**. [Funciones de congestión en corredores segregados de buses usando microsimulación](pdfs/2013_1.pdf). Oral presentation. *XVI Congreso Chileno de Ingeniería de Transporte*, Santiago, Chile, August 2013.
 
 ### Invited seminars and lectures
 
@@ -198,7 +280,7 @@ format:
 
 `2025` **J. Orrego-Oñate**. De la movilidad al apoyo electoral: Aceptabilidad de las transformaciones urbanas en Barcelona. Invited seminar, *Seminario Viernes de Transporte*, Department of Civil Engineering, Universidad de Chile, Santiago, April 2025.
 
-`2018` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. Density differences: Exploring built environment relationships with walking between and within metropolitan areas. *Friday Transportation Seminar*, Portland State University, February 2018.
+`2018` **J. Orrego-Oñate**, P. Singleton, J. Totten, R. Schneider, and K. J. Clifton. [Density differences: Exploring built environment relationships with walking between and within metropolitan areas](pdfs/2018_1_seminar.pdf). *Friday Transportation Seminar*, Portland State University, February 2018.
 
 ### Workshops
 
@@ -231,9 +313,9 @@ format:
 
 `2021–2023` *City of Portland*, Central City in Motion working group: advisor, selected by open call.
 
-`2021` Coordination of the 15–20 specialists who drafted the transport chapter of the programme of the government elected in Chile in 2021.
+`2021` Coordination of the 15–20 specialists who drafted the transport chapter of the programme of the government elected in Chile in 2021; electoral data analysis for the same campaign.
 
-`2015–2016` Executive Secretary of the platform "A new transit system for Santiago"; proposals presented to Chile's Secretary of Transportation.
+`2015–2016` Executive Secretary of the platform "A new transit system for Santiago", convened to redesign Santiago's bus system; its proposals were presented to Chile's Secretary of Transportation.
 
 ## Professional memberships
 
